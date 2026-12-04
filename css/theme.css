@@ -15,17 +15,17 @@
 }
 
 [data-theme="evergreen"] {
-  --bg: #0f2a1f;
-  --panel: rgba(0, 0, 0, 0.2);
-  --text: #edfff3;
+  --bg: #2a3d33;
+  --panel: rgba(0, 0, 0, 0.15);
+  --text: #f0f5f1;
 
-  --surface: #2f7a56;
-  --surface-dark: #1c5239;
-  --surface-light: #3a8f66;
-  --surface-lighter: #5aab82;
+  --surface: #6a917b;
+  --surface-dark: #4d6d5b;
+  --surface-light: #7aa18b;
+  --surface-lighter: #9dbfab;
 
-  --accent: #d4ff5c;
-  --accent-hover: #a3cc3a;
+  --accent: #d3e8b0;
+  --accent-hover: #b8d295;
 }
 
 [data-theme="gruvbox-dark"] {
